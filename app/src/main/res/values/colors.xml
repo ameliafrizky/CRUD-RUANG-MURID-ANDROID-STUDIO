@@ -1,0 +1,20 @@
+<resources>
+    <!-- Warna utama & accent -->
+    <color name="lilac_primary">#7E57C2</color>
+    <color name="lilac_pink">#C590D9</color>
+    <color name="lilac">#B39DDB</color>
+    <color name="pink">#FF4081</color>
+    <color name="pink_secondary">#F06292</color>
+
+    <!-- Warna umum -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="text_light">#B0B0B0</color>
+
+    <!-- Material default -->
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+</resources>

@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">Pasti Bisa</string>
+
+    <!-- Materi -->
+    <string name="judul_materi_hint">Judul Materi</string>
+    <string name="deskripsi_hint">Deskripsi Materi</string>
+    <string name="guru_hint">Guru Pengajar</string>
+    <string name="file_hint">File / Link Materi</string>
+    <string name="tambah_materi">Tambah Materi</string>
+    <string name="update_materi">Update Materi</string>
+    <string name="hapus_materi">Hapus Materi</string>
+
+    <!-- Tombol -->
+    <string name="btn_simpan">Simpan</string>
+    <string name="btn_batal">Batal</string>
+    <string name="btn_kirim">Kirim</string>
+
+    <!-- Konsisten dengan XML layout -->
+    <string name="simpan">Simpan</string>
+    <string name="batal">Batal</string>
+
+    <!-- Pencarian & Kosong -->
+    <string name="cari">Cari</string>
+    <string name="kosong">Tidak ada data</string>
+    <string name="teks_kosong">Belum ada komentar</string> <!-- String teks kosong -->
+
+    <!-- Kelas -->
+    <string name="nama_kelas_hint">Nama Kelas</string>
+
+    <!-- Forum -->
+    <string name="nama_user_hint">Nama</string>
+    <string name="komentar_hint">Tulis komentar...</string>
+    <string name="hint_komentar">Masukkan komentar Anda di sini</string> <!-- HINT komentar baru -->
+    <string name="title_forum">Forum Diskusi</string>
+
+    <!-- Jadwal -->
+    <string name="mapel_hint">Mata Pelajaran</string>
+    <string name="hari_hint">Hari</string>
+    <string name="jam_hint">Jam</string>
+    <string name="text_kosong">Belum ada data</string>
+    <string name="title_jadwal">Jadwal Pelajaran</string>
+
+</resources>

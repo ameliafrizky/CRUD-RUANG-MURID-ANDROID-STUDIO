@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Input postingan baru -->
+    <EditText
+        android:id="@+id/etForum"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:hint="Tulis postingan..."
+        android:background="@drawable/btn_rounded"
+        android:padding="16dp"/>
+
+    <Button
+        android:id="@+id/btnAddForum"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Tambah Postingan"
+        android:background="@drawable/btn_rounded"
+        android:layout_marginTop="12dp"/>
+
+    <!-- ListView untuk menampilkan postingan -->
+    <ListView
+        android:id="@+id/listViewForum"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"/>
+</LinearLayout>

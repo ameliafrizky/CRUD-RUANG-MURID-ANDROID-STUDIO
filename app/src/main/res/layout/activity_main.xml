@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <Button
+        android:id="@+id/btnKelas"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Kelas"/>
+
+    <Button
+        android:id="@+id/btnForum"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Forum"
+        android:layout_marginTop="16dp"/>
+
+    <Button
+        android:id="@+id/btnJadwal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Jadwal"
+        android:layout_marginTop="16dp"/>
+
+    <Button
+        android:id="@+id/btnMateri"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Materi"
+        android:layout_marginTop="16dp"/>
+</LinearLayout>

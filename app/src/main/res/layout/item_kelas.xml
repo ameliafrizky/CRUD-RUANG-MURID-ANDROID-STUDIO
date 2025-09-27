@@ -1,0 +1,25 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="12dp"
+    android:background="?attr/selectableItemBackground"
+    android:clickable="true">
+
+    <TextView
+        android:id="@+id/tv_nama_kelas"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Nama Kelas"
+        android:layout_weight="1"
+        android:textSize="16sp"
+        android:textColor="@color/lilac_primary"/>
+
+    <ImageButton
+        android:id="@+id/btn_delete_kelas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@android:drawable/ic_delete"
+        android:background="?attr/selectableItemBackgroundBorderless"/>
+</LinearLayout>
